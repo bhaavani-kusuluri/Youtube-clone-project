@@ -4,11 +4,10 @@ A frontend web development project inspired by YouTube, built using HTML5 and CS
 
 🌐 Live Demo
 
-"View Live Website" (https://bhaavani-kusuluri.github.io/youtube-clone-project/)
-
+[View Live Website](https://bhaavani-kusuluri.github.io/Youtube-clone-project/)
 📸 Project Preview
 
-![YouTube Clone](homepage.png)
+![YouTube Clone](homepage.png.png)
 
 🚀 Features
 
